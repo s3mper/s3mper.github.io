@@ -1,7 +1,6 @@
 [
   "table-editor-obsidian",
   "obsidian-smart-typography",
-  "cm-typewriter-scroll-obsidian",
   "image-converter",
   "editing-toolbar",
   "image-captions",
@@ -9,5 +8,6 @@
   "obsidian-emoji-toolbar",
   "mermaid-tools",
   "dataview",
-  "oz-clear-unused-images"
+  "oz-clear-unused-images",
+  "typewriter-mode"
 ]
