@@ -14,8 +14,6 @@ tags: [logic]
 
 <!-- markdownlint-disable MD010 MD025 MD033 -->
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
 # 논증의 분류와 평가
 
 ## 목차

@@ -23,8 +23,6 @@ tags: [computer-network, network]
 
 ---
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
 # Digital Transmission
 
 Digital Data -> Digital Signals
@@ -110,11 +108,6 @@ Block Coding
 - 정보통신용어사전. 「신호 요소, 信號要素, signal element」. [정보통신용어사전](https://terms.tta.or.kr/dictionary/dictionaryView.do?word_seq=055625-1)
 - 정보통신용어사전. 「데이터 요소」. [정보통신용어사전](https://terms.tta.or.kr/dictionary/dictionaryView.do?word_seq=040320-1)
 - ideadummy. 「[데이터 통신] Line coding에 대해」. [Tistory](https://ideadummy.tistory.com/102)
-
-<script>
-mermaid.initialize({startOnLoad:true});
-window.mermaid.init(undefined, document.querySelectorAll('.language-mermaid'));
-</script>
 
 <div class="obsidian-links" style="display: none;">
 

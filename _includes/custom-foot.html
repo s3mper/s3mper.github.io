@@ -1,5 +1,12 @@
-<!-- Optional footer content -->
-<script>
-mermaid.initialize({startOnLoad:true});
-window.mermaid.init(undefined, document.querySelectorAll('.language-mermaid'));
+<script type="module">
+  const diagrams = document.querySelectorAll('.mermaid, code.language-mermaid');
+  if (diagrams.length) {
+    try {
+      const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@13.0.0/dist/mermaid.esm.min.mjs');
+      mermaid.initialize({ startOnLoad: false });
+      await mermaid.run({ nodes: diagrams });
+    } catch (error) {
+      console.warn('Mermaid diagrams could not be rendered.', error);
+    }
+  }
 </script>

@@ -14,8 +14,6 @@ tags: [blog, markdown]
 
 <!-- markdownlint-disable MD004 MD007 MD022 MD025 MD029 MD032 MD033 MD034 MD035 MD048 MD059 -->
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
 # 마크다운 문법 총정리
 
 > 시리즈: [Index](/Markdown-Syntax-Index/)
@@ -300,8 +298,3 @@ graph TB
 마크다운에 HTML, CSS, JS 문법을 적용시킬 수 있다.  
 HTML의 각종 태그, `<style>`, `<script>`로 감싸고 그 안에 각각의 문법에 맞는 코드를 작성하면 된다.  
 태그로 감싸져 있는 부분은 마크다운 문법 적용이 안 된다.
-
-<script>
-mermaid.initialize({startOnLoad:true});
-window.mermaid.init(undefined, document.querySelectorAll('.language-mermaid'));
-</script>

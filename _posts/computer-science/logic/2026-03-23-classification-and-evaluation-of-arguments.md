@@ -14,8 +14,6 @@ tags: [logic]
 
 <!-- markdownlint-disable MD010 MD025 MD033 -->
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
 # 논증의 분류와 평가
 
 ## 목차
@@ -527,11 +525,6 @@ graph LR
 
 </div>
 </details>
-
-<script>
-mermaid.initialize({startOnLoad:true});
-window.mermaid.init(undefined, document.querySelectorAll('.language-mermaid'));
-</script>
 
 <div class="obsidian-links" style="display: none;">
 
