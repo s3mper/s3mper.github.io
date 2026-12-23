@@ -97,3 +97,9 @@ Cloudflare는 AI가 생성한 코드를 **Dynamic Workers 기반의 격리된 �
 
 - [Cloudflare – Code Mode 소개](https://blog.cloudflare.com/code-mode/)
 - [Cloudflare – 1,000토큰으로 전체 API 제공하기](https://blog.cloudflare.com/code-mode-mcp/)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[LLM\] Agent Skills의 구조와 Prompt·MCP의 차이](../../_posts/ai-and-data/ai/2026-05-07-agent-skills.md)
+
+</div>

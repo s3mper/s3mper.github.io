@@ -1322,3 +1322,10 @@ $$RVA=Offset-RawPointer+SectionVA$$
 | 7   | [UPX 공식 홈페이지](https://upx.github.io/)                                                                                    | 패킹과 언패킹의 개념                                          |
 | 8   | [UPX 공식 문서](https://github.com/upx/upx/blob/devel/doc/upx-doc.html)                                                      | UPX 옵션 및 언패킹 명령                                      |
 | 9   | [Intel Software Developer's Manual](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) | x86/x64 레지스터, 명령어, 스택 및 분기                           |
+
+<div class="obsidian-links" style="display: none;">
+
+[2026-10-14-bof](../CTF/2026-10-14-bof.md)
+[ghidra-mcp](../ghidra-mcp.md)
+
+</div>

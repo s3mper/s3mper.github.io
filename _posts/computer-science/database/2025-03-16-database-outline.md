@@ -76,6 +76,6 @@ tags: [database]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[DATABASE\] DBS(DataBase System)란?](2025-04-01-Database-DBS.md)
+[\[DATABASE\] DBS(DataBase System)란?](2025-04-01-database-dbs.md)
 
 </div>

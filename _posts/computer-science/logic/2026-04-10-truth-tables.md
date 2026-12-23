@@ -248,7 +248,7 @@ permalink: /truth-tables/
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 논리적 연결사 2](2026-04-10-The-Symbolization-of-Everyday-Language.md)
-[\[LOGIC\] 진리표 증명](2026-05-05-Proof-of-Validity-through-Truth-Tables.md)
+[\[LOGIC\] 논리적 연결사 2](2026-04-10-the-symbolization-of-everyday-language.md)
+[\[LOGIC\] 진리표 증명](2026-05-05-proof-of-validity-through-truth-tables.md)
 
 </div>

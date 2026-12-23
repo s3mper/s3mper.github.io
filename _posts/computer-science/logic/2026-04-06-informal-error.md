@@ -463,7 +463,7 @@ tags: [logic]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 형식적 오류](2026-04-06-Perfunctory-Error.md)
-[\[LOGIC\] 논리적 연결사](2026-04-10-Logical-Connectives.md)
+[\[LOGIC\] 형식적 오류](2026-04-06-formal-fallacies.md)
+[\[LOGIC\] 논리적 연결사](2026-04-10-logical-connectives.md)
 
 </div>

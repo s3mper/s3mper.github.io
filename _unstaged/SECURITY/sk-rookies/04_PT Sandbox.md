@@ -419,3 +419,9 @@ PT Sandbox 자체도 악성코드를 다루는 시스템이므로 철저한 보�
 
 - Positive Technologies. 「Positive Technologies — PT Sandbox 제품 소개」. [Positive Technologies](https://global.ptsecurity.com/en/products/sandbox/)
 - MITRE ATT&CK. 「MITRE ATT&CK — 공격 전술·기법 분류」. [MITRE ATT&CK](https://attack.mitre.org/)
+
+<div class="obsidian-links" style="display: none;">
+
+[02_생성형 AI를 활용한 악성코드 분석](02_생성형%20AI를%20활용한%20악성코드%20분석.md)
+
+</div>

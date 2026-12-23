@@ -184,6 +184,6 @@ tags: [computer-vision, image-processing]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] Voting Schemes](2025-10-08-Hough-RANSAC.md)
+[\[COMPUTER VISION\] Voting Schemes](2025-10-08-hough-ransac.md)
 
 </div>

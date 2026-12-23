@@ -19,3 +19,9 @@ FROM DUAL
 
 이진탐색트리
 
+
+<div class="obsidian-links" style="display: none;">
+
+[Blind SQL Injection 개념](../../_posts/SECURITY/security-fundamentals/2024-11-28-blind-sql-injection.md)
+
+</div>

@@ -44,6 +44,6 @@ guid: https://s3mper.github.io/Database-Relational-Constraints/
 
 <div class="obsidian-links" style="display: none;">
 
-[\[DATABASE\] Data Model이란?](2025-04-01-Database-Data-Model.md)
+[\[DATABASE\] Data Model이란?](../../../_posts/computer-science/database/2025-04-01-database-data-model.md)
 
 </div>

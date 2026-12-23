@@ -97,3 +97,10 @@
 - [IDS](IDS.md)
 - [DDoS](DDoS.md)
 - [TCP-IP Attack](TCP-IP%20Attack.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[DNS Attack](기말고사/DNS%20Attack.md)
+[산업 제어 시스템](기말고사/산업%20제어%20시스템.md)
+
+</div>

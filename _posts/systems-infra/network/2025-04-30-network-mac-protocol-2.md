@@ -59,7 +59,7 @@ tags: [computer-network, network]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] MAC Protocol](2025-04-30-Network-MAC-Protocol-1.md)
-[\[NETWORK\] 콘텐츠 전송 네트워크(CDN)](2025-11-19-Content-Delivery-Network.md)
+[\[NETWORK\] MAC Protocol](2025-04-30-network-mac-protocol-1.md)
+[\[NETWORK\] 콘텐츠 전송 네트워크(CDN)](2025-11-19-content-delivery-network.md)
 
 </div>

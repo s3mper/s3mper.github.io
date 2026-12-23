@@ -111,7 +111,7 @@ Block Coding
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] Protocol이란?](2025-04-03-Network-Protocol.md)
-[\[NETWORK\] MAC 계층](2025-04-24-Network-MAC.md)
+[\[NETWORK\] Protocol이란?](2025-04-03-network-protocol.md)
+[\[NETWORK\] MAC 계층](2025-04-24-network-mac.md)
 
 </div>

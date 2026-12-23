@@ -463,6 +463,6 @@ OSI 네트워크 계층에서 호스트의 주소지정과 패킷 분할 및 조
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 리눅스 마스터 2급 기출 문제](2022-06-24-Linux-Master-Grade-2-CBT-1.md)
+[\[LINUX\] 리눅스 마스터 2급 기출 문제](2022-06-24-linux-master-grade-2-cbt-1.md)
 
 </div>

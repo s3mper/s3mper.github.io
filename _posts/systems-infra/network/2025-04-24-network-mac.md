@@ -101,7 +101,7 @@ MAC 프로토콜은 크게 채널 접근 방식을 제어하는 규칙에 따라
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 데이터 전송(Data Transmission)이란?](2025-04-04-Network-Transmission.md)
-[\[NETWORK\] MAC Protocol](2025-04-30-Network-MAC-Protocol-1.md)
+[\[NETWORK\] 데이터 전송(Data Transmission)이란?](2025-04-04-network-transmission.md)
+[\[NETWORK\] MAC Protocol](2025-04-30-network-mac-protocol-1.md)
 
 </div>

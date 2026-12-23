@@ -57,3 +57,9 @@ permalink: /discrete-mathematics-set/
 3. 모든 집합 A에 대해 A ⊆ U
 4. 집합 A, B, C에 대해 A ⊆ B이고, B ⊆ C이면, A ⊆ C
 5. 집합 A, B에 대해 A = B ↔ (A ⊆ A ∧ A ⊆ A)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[Discrete Math\] 이산수학 논리: 명제, 논리 연산과 한정자](2022-10-07-discrete-mathematics-logic.md)
+
+</div>

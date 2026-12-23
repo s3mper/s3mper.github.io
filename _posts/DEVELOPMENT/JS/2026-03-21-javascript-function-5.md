@@ -289,6 +289,6 @@ function saveUser(user) {
 
 <div class="obsidian-links" style="display: none;">
 
-[\[JS\] 함수(Function) 4](2026-03-21-JavaScript-Function-4.md)
+[\[JS\] 함수(Function) 4](2026-03-21-javascript-function-4.md)
 
 </div>

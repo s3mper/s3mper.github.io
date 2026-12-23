@@ -121,7 +121,7 @@ D(E(m)) = E(m) ⊕ OTP = 	1110100 1110010
 ```
 
 > 참고
-> [One Time Password, OTPassword](../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2026-01-05-One-Time-Password.md)
+> [One Time Password, OTPassword](../../../_posts/SECURITY/security-fundamentals/2026-01-05-one-time-password.md)
 
 ## 5. Block Cipher V.S. Streaming Cipher
 ### 5.1. Block Cipher

@@ -117,7 +117,7 @@ A≡B = (A⊃B)∙(B⊃A)
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 논리적 연결사](2026-04-10-Logical-Connectives.md)
-[\[LOGIC\] 진리표](2026-04-10-Vote-of-Truth.md)
+[\[LOGIC\] 논리적 연결사](2026-04-10-logical-connectives.md)
+[\[LOGIC\] 진리표](2026-04-10-truth-tables.md)
 
 </div>

@@ -41,6 +41,6 @@ e.g. `SELECT * FROM TABLE ORDER BY SCORE LIMIT 3`
 
 <div class="obsidian-links" style="display: none;">
 
-[\[MySQL\] DATA TYPE](2024-11-12-MySQL-Data-Type.md)
+[\[MySQL\] DATA TYPE](2024-11-12-mysql-data-type.md)
 
 </div>

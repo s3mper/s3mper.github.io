@@ -5,4 +5,4 @@
 
 ## 관련 문서
 
-- [\[SECURITY\] 인코딩과 암호화, 해시](../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2024-11-05-Encoding-Encryption-Hash.md)
+- [\[SECURITY\] 인코딩과 암호화, 해시](../../../_posts/SECURITY/security-fundamentals/2024-11-05-encoding-encryption-hash.md)

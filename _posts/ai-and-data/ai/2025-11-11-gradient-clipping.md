@@ -122,6 +122,6 @@ $$
 
 <div class="obsidian-links" style="display: none;">
 
-[Momentum](../../../_unstaged/AI_AND_DATA/AIM/Momentum.md)
+[Momentum](../../../_unstaged/ai-and-data/aim/Momentum.md)
 
 </div>

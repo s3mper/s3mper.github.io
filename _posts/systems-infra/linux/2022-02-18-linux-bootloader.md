@@ -173,7 +173,7 @@ cat etc/shadow 패스워드가 암호화되서 저장
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 리눅스 파티션과 설치 준비 작업](2022-02-15-Linux-Partition-and-Installing.md)
-[\[LINUX\] 리눅스 시스템 종료를 위한 명령어](2022-02-18-Linux-Commands-for-Shutting-Down.md)
+[\[LINUX\] 리눅스 파티션과 설치 준비 작업](2022-02-15-linux-partition-and-installing.md)
+[\[LINUX\] 리눅스 시스템 종료를 위한 명령어](2022-02-18-linux-commands-for-shutting-down.md)
 
 </div>

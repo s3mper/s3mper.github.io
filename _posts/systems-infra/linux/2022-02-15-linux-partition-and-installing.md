@@ -465,7 +465,7 @@ VirtualBox, VMware 등의 가상화 프로그램 안에 리눅스를 설치하�
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 리눅스 구조 및 배포판의 종류](2022-02-15-Linux-Structures-and-Distribution-Types.md)
-[\[LINUX\] 부트로더 grub에 대한 설명과 실행레벨 설명](2022-02-18-Linux-Bootloader.md)
+[\[LINUX\] 리눅스 구조 및 배포판의 종류](2022-02-15-linux-structures-and-distribution-types.md)
+[\[LINUX\] 부트로더 grub에 대한 설명과 실행레벨 설명](2022-02-18-linux-bootloader.md)
 
 </div>

@@ -368,7 +368,7 @@ UTP 케이블은 5개의 카테고리로 분류되며 유선 LAN을 연결함.
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 네트워크 통신망(Network Topology)](2023-01-27-Network-Topology.md)
-[\[NETWORK\] Data Communications란?](2025-03-05-Network-Introduction.md)
+[\[NETWORK\] 네트워크 통신망(Network Topology)](2023-01-27-network-topology.md)
+[\[NETWORK\] Data Communications란?](2025-03-05-network-introduction.md)
 
 </div>

@@ -79,4 +79,4 @@ $$\theta_{t+1} = \theta_t - \eta v_t$$
 ## 관련 문서
 
 - [SGD (Stochastic Gradient Descent, 확률적 경사 하강법)](Stochastic_Gradient_Descent.md)
-- [\[AI\] Gradient Clipping](../../../_posts/AI_AND_DATA/AI/2025-11-11-Gradient-Clipping.md)
+- [\[AI\] Gradient Clipping](../../../_posts/ai-and-data/ai/2025-11-11-gradient-clipping.md)

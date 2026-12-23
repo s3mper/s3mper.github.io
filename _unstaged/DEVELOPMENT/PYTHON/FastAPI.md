@@ -10,7 +10,7 @@
 
 ## 관련 문서
 
-- [멀티플랫폼 장소 리뷰 비교 분석 서비스 설계 문서](../../PROJECT/여행지/멀티플랫폼%20리뷰%20분석%20시스템/02_설계.md)
+- [멀티플랫폼 장소 리뷰 비교 분석 서비스 설계 문서](../../PROJECT/여행지/멀티플랫폼-리뷰-분석-시스템/02_설계.md)
 - [pydantic](pydantic.md)
 - [dataclass](dataclass.md)
 - [asyncio](asyncio.md)

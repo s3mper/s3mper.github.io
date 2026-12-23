@@ -62,3 +62,9 @@ $arr = array(
 - pjh445. 「-> 연산자 의미」. [네이버 블로그](https://blog.naver.com/pjh445/222140371310)
 - withhsunny. 「-> 와 =>의 차이점」. [Tistory](https://withhsunny.tistory.com/63)
 - PHP Docs. 「Objects」. [PHP Docs](https://www.php.net/manual/en/language.types.object.php)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[PHP\] echo로 문자열 출력하기](2024-11-03-php-echo.md)
+
+</div>

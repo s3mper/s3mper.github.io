@@ -92,7 +92,7 @@ _허드(HURD)_
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] OS 정의 및 분류](2022-02-15-Linux-OS-Definition-and-Classification.md)
-[\[LINUX\] 리눅스 파티션과 설치 준비 작업](2022-02-15-Linux-Partition-and-Installing.md)
+[\[LINUX\] OS 정의 및 분류](2022-02-15-linux-os-definition-and-classification.md)
+[\[LINUX\] 리눅스 파티션과 설치 준비 작업](2022-02-15-linux-partition-and-installing.md)
 
 </div>

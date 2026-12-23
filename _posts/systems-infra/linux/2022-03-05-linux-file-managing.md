@@ -45,7 +45,7 @@ rm (opt) [삭제할 file 또는 directory]: 파일 삭제 시 사용
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 사용자 및 그룹관리](2022-02-27-Linux-Managing-Users-and-Groups.md)
-[\[LINUX\] Redirection](2022-03-07-Linux-Redirection.md)
+[\[LINUX\] 사용자 및 그룹관리](2022-02-27-linux-managing-users-and-groups.md)
+[\[LINUX\] Redirection](2022-03-07-linux-redirection.md)
 
 </div>

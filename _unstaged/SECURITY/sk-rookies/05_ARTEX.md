@@ -93,3 +93,9 @@ ARTEX와 같은 자율형 보안 도구에서는 여러 에이전트가 각자�
 2. 안랩 콘텐츠센터: https://www.ahnlab.com/ko/contents/content-center/36300
 3. GitHub, `jiwoochris/artex-ko`: https://github.com/jiwoochris/artex-ko
 4. IT조선, '주요 AI 침투테스트 도구 비교',
+
+<div class="obsidian-links" style="display: none;">
+
+[04_PT Sandbox](04_PT%20Sandbox.md)
+
+</div>

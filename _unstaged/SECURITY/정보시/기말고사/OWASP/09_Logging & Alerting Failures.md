@@ -154,3 +154,9 @@ OWASP가 제시하는 권고를 정리하면 다음과 같다.([OWASP Foundation
 
 - [Software or Data Integrity Failures](08_Software%20or%20Data%20Integrity%20Failures.md)
 - [Mishandling of Exceptional Conditions](10_Mishandling%20of%20Exceptional%20Conditions.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[logging](../../../../DEVELOPMENT/PYTHON/logging.md)
+
+</div>

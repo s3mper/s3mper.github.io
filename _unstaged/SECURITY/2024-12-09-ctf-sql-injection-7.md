@@ -33,6 +33,6 @@ date_to=
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] SQL Injection 정리](../SECURITY_FUNDAMENTALS/2024-11-14-SQL-Injection.md)
+[\[SECURITY\] SQL Injection 정리](../../_posts/SECURITY/security-fundamentals/2024-11-14-sql-injection.md)
 
 </div>

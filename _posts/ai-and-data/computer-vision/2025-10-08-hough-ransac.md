@@ -179,7 +179,8 @@ e.g. **허프 변환(Hough transform)**, **RANSAC의 합의 집합(consensus set
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] Edge](2025-10-07-Edge.md)
-[\[COMPUTER VISION\] 지역 특징 검출](2025-10-09-Local-Feature-Detection.md)
+[\[COMPUTER VISION\] Edge](2025-10-07-edge.md)
+[\[COMPUTER VISION\] 지역 특징 검출](2025-10-09-local-feature-detection.md)
+[\[Baekjoon\] 백준 11758 CCW 풀이](../../computer-science/algorithm/2025-03-05-baekjoon-11758-python.md)
 
 </div>

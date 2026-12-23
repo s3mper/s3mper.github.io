@@ -659,3 +659,9 @@ measurement 이후에는 거의 숫자 배열 중심으로 바뀐다.
 
 원하면 다음에는 이걸 바탕으로
 `pretext`의 **파일별 책임 분리 평가**, **설계 장단점**, **리팩터링 포인트**, **다른 텍스트 레이아웃 방식(DOM 측정, canvas naive wrapping)과 비교**까지 이어서 분석해줄 수 있다.
+
+<div class="obsidian-links" style="display: none;">
+
+[pretext4](pretext4.md)
+
+</div>

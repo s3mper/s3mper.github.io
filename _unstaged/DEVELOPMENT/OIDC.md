@@ -15,3 +15,9 @@ OAuth 2.0 위에 구축된 신원 인증 프로토콜
 - [SSO (Single Sign On)](SSO.md)
 - [Authentik](Authentik.md)
 - [목차](Happy-Path.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[OAuth](../SECURITY/정보시/기말고사/OAuth.md)
+
+</div>

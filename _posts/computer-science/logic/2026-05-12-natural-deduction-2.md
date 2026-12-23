@@ -134,6 +134,6 @@ tags: [logic]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 자연 연역 1](2026-05-12-Natural-Deduction-1.md)
+[\[LOGIC\] 자연 연역 1](2026-05-12-natural-deduction-1.md)
 
 </div>

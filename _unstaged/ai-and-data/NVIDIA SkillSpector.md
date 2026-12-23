@@ -61,3 +61,9 @@ GitHub 등에서 외부 Skill 다운로드
 - [NVIDIA 공식 사용 문서](https://docs.nvidia.com/skills/scanning-agent-skills)
 
 보안 프로젝트 관점에서는 **AI 에이전트 스킬 취약점 분석 및 악성 스킬 탐지 시스템**을 구축할 때 참고하기 좋은 오픈소스입니다.
+
+<div class="obsidian-links" style="display: none;">
+
+[\[LLM\] Agent Skills의 구조와 Prompt·MCP의 차이](../../_posts/ai-and-data/ai/2026-05-07-agent-skills.md)
+
+</div>

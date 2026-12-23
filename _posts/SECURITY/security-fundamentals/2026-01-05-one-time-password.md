@@ -160,6 +160,6 @@ Event-Synchronous OTP는 시간 대신 **이벤트/카운터(예: 버튼 누름,
 <div class="obsidian-links" style="display: none;">
 
 [3_Hash](../../../_unstaged/SECURITY/정보시/3_Hash.md)
-[\[SECURITY\] Bypass OTP In Mobile Apps](../../../_unstaged/SECURITY/2026-01-05-One-Time-Password%201.md)
+\[SECURITY\] Bypass OTP In Mobile Apps (원본 확인 필요)
 
 </div>

@@ -510,15 +510,15 @@ ORM에서도 외부 입력은 바인딩 변수로 전달해야 한다.
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] SQL Injection Tip](2024-12-04-SQL-Injection-Tip.md)
-[\[CTF\] CTF 풀이: Cookie, SQL Injection](../CTF/2024-11-18-CTF-SQL-Injection-1.md)
-[\[CTF\] CTF 문제 풀이: SQL Injection w. UNION](../CTF/2024-11-25-CTF-SQL-Injection-2.md)
-[\[CTF\] CTF 문제 풀이: SQL Injection](../CTF/2024-11-26-CTF-SQL-Injection-3.md)
-[\[CTF\] CTF 문제 풀이: SQL Injection](../CTF/2024-11-28-CTF-SQL-Injection-4.md)
-[\[CTF\] CTF 문제 풀이: Error Based SQL Injection](../CTF/2024-11-28-CTF-SQL-Injection-5.md)
-[\[CTF\] CTF 문제 풀이: Blind SQL Injection](../CTF/2024-11-29-CTF-SQL-Injection-6.md)
-[\[CTF\] CTF 문제 풀이: SQL Injection](../CTF/2024-12-09-CTF-SQL-Injection-7.md)
-[\[CTF\] Dreamhack 문제 풀이: Really Not SQL](../CTF/2026-07-24-Really-Not-SQL.md)
-[\[SECURITY\] WEB 취약점](2025-02-21-WEB-Secure-Weak-Points.md)
+[\[SECURITY\] SQL Injection Tip](2024-12-04-sql-injection-tip.md)
+[\[CTF\] CTF 풀이: Cookie, SQL Injection](../../../_unstaged/SECURITY/2024-11-18-ctf-sql-injection-1.md)
+[\[CTF\] CTF 문제 풀이: SQL Injection w. UNION](../../../_unstaged/SECURITY/2024-11-25-ctf-sql-injection-2.md)
+[\[CTF\] CTF 문제 풀이: SQL Injection](../../../_unstaged/SECURITY/2024-11-26-ctf-sql-injection-3.md)
+[\[CTF\] CTF 문제 풀이: SQL Injection](../../../_unstaged/SECURITY/2024-11-28-ctf-sql-injection-4.md)
+[\[CTF\] CTF 문제 풀이: Error Based SQL Injection](../../../_unstaged/SECURITY/2024-11-28-ctf-sql-injection-5.md)
+[\[CTF\] CTF 문제 풀이: Blind SQL Injection](../../../_unstaged/SECURITY/2024-11-29-ctf-sql-injection-6.md)
+[\[CTF\] CTF 문제 풀이: SQL Injection](../../../_unstaged/SECURITY/2024-12-09-ctf-sql-injection-7.md)
+[\[CTF\] Dreamhack 문제 풀이: Really Not SQL](../CTF/2026-07-24-really-not-sql.md)
+[\[SECURITY\] WEB 취약점](2025-02-21-web-secure-weak-points.md)
 
 </div>

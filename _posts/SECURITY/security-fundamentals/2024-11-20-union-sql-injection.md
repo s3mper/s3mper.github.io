@@ -116,7 +116,8 @@ UNION SQL Injection(이하 UNION SQLi): SQL Injection 중에서 `UNION` 구문�
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] SQL Injection 정리](2024-11-14-SQL-Injection.md)
-[\[CTF\] CTF 문제 풀이: SQL Injection w. UNION](../CTF/2024-11-25-CTF-SQL-Injection-2.md)
+[\[SECURITY\] SQL Injection 정리](2024-11-14-sql-injection.md)
+[\[CTF\] CTF 문제 풀이: SQL Injection w. UNION](../../../_unstaged/SECURITY/2024-11-25-ctf-sql-injection-2.md)
+[\[MySQL\] UNION](../../computer-science/database/2026-11-03-sql-union.md)
 
 </div>

@@ -61,6 +61,6 @@ oscp
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] WEB 취약점](2025-02-21-WEB-Secure-Weak-Points.md)
+[\[SECURITY\] WEB 취약점](2025-02-21-web-secure-weak-points.md)
 
 </div>

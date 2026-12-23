@@ -229,7 +229,7 @@ Web Service = Web Server(Static Resource) + WAS(Dinamic Resource) + DB
 
 <div class="obsidian-links" style="display: none;">
 
-[\[WEB\] 웹 개요](2024-10-17-Web-Outline.md)
-[\[WEB\] 로그인 로직](2024-11-03-WEB-Login-Logic.md)
+[\[WEB\] 웹 개요](2024-10-17-web-outline.md)
+[\[WEB\] 로그인 로직](2024-11-03-web-login-logic.md)
 
 </div>

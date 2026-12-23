@@ -124,7 +124,7 @@ _/etc/gshadow_
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 디렉토리 조작명령어 설명 및 실습](2022-02-27-Linux-Directory-Manipulation-Commands.md)
-[\[LINUX\] 파일관련 복사, 이동, 삭제 명령 설명 및 실습](2022-03-05-Linux-File-Managing.md)
+[\[LINUX\] 디렉토리 조작명령어 설명 및 실습](2022-02-27-linux-directory-manipulation-commands.md)
+[\[LINUX\] 파일관련 복사, 이동, 삭제 명령 설명 및 실습](2022-03-05-linux-file-managing.md)
 
 </div>

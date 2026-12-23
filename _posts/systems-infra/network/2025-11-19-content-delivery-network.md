@@ -137,6 +137,6 @@ tags: [cdn, network, edge-computing]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] MAC Protocol 2](2025-04-30-Network-MAC-Protocol-2.md)
+[\[NETWORK\] MAC Protocol 2](2025-04-30-network-mac-protocol-2.md)
 
 </div>

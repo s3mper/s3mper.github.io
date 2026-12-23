@@ -55,3 +55,11 @@ tags: [blog, markdown]
 - chinsun9. 「Github Blog 느린 웹 해결하기」. [Github 블로그](https://chinsun9.github.io/2021/05/31/%EA%B9%83%ED%97%88%EB%B8%8C-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EB%8A%90%EB%A6%B0-%EC%9B%B9-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0/#%EC%83%81%ED%99%A9)
 - computer-science-student. 「토글(toggle), Expander control(접기/펼치기)」. [Tistory](https://computer-science-student.tistory.com/388)
 - jhjangjh. 「LaTex 수식 작성법 정리」. [Velog](https://velog.io/@jhjangjh/LaTex-%EC%88%98%EC%8B%9D-%EC%9E%91%EC%84%B1%EB%B2%95-%EC%A0%95%EB%A6%AC)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[Markdown\] 마크다운 문법 1: 제목, 강조, 목록과 링크](2021-12-11-markdown-syntax-1.md)
+[\[Markdown\] 마크다운 문법 2: 코드, 표, 수식과 앵커](2021-12-11-markdown-syntax-2.md)
+[\[Markdown\] 마크다운 문법 3: 이미지, 다이어그램과 HTML](2021-12-11-markdown-syntax-3.md)
+
+</div>

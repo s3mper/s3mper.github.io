@@ -315,3 +315,10 @@ FTP는 파일 전송 기술의 기반을 만든 중요한 프로토콜이지만,
 - Google Cloud Docs. 「Google Cloud SFTP 문서」. [Google Cloud Docs](https://docs.cloud.google.com/integration-connectors/docs/connectors/sftp/configure)
 
 - r62138808. 「원문」. [Medium](https://medium.com/@r62138808/one-smiley-face-one-root-shell-the-vsftpd-2-3-4-backdoor-in-metasploitable-2-9211680b2412)
+
+<div class="obsidian-links" style="display: none;">
+
+[vsftpd 2.3.4](../../SECURITY/sk-rookies/application-security/vsftpd%202.3.4.md)
+[네트워크 프로토콜과 OSI·TCP/IP 계층 모델](../../../_posts/systems-infra/network/2025-04-03-network-protocol.md)
+
+</div>

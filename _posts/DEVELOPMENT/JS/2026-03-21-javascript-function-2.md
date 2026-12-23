@@ -178,7 +178,7 @@ const sayHi = function() {
 
 <div class="obsidian-links" style="display: none;">
 
-[\[JS\] 함수(Function) 1](2026-03-21-JavaScript-Function-1.md)
-[\[JS\] 함수(Function) 3](2026-03-21-JavaScript-Function-3.md)
+[\[JS\] 함수(Function) 1](2026-03-21-javascript-function-1.md)
+[\[JS\] 함수(Function) 3](2026-03-21-javascript-function-3.md)
 
 </div>

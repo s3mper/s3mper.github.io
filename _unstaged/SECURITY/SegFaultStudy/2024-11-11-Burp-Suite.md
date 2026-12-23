@@ -585,4 +585,10 @@ Comparer는 두 요청이나 응답의 차이를 비교할 때 사용한다.
 
 ## 관련 문서
 
-- [\[SECURITY\] 모의해킹 보고서 작성 팁](../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2024-12-19-Penetration-Testing-Report-Write-Tip.md)
+- [\[SECURITY\] 모의해킹 보고서 작성 팁](../../../_posts/SECURITY/security-fundamentals/2024-12-19-penetration-testing-report-write-tip.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[burp suite 설정](../burp%20suite%20설정.md)
+
+</div>

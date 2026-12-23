@@ -31,3 +31,9 @@ exit를 해야 코드가 노출 되지 않는다
 302found
 redirect는 되지만 html 코드가 다 보임
 노출되면?
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트로 웹페이지 리디렉션하기](../../../_posts/DEVELOPMENT/JS/2024-12-26-js-page-redirect.md)
+
+</div>

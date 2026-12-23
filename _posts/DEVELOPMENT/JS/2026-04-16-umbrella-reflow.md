@@ -41,3 +41,9 @@ Move your cursor to drag the umbrella around. Text falls like rain in vertical c
 <script type="module" src="{{ '/assets/js/umbrella-reflow.js' | relative_url }}"></script>
 
 pretext demo
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트로 DOM 요소에 접근하고 조작하기](2024-12-26-js-dom-handle.md)
+
+</div>

@@ -78,3 +78,9 @@ tags: [software-design, software-quality]
 ## 출처
 
 - ACADEMIA. 「Software Quality Models and Philosophies」. [ACADEMIA](https://www.academia.edu/24491465/Chapter_One_1_Software_Quality_Models_and_Philosophies_1_1_Introduction)
+
+<div class="obsidian-links" style="display: none;">
+
+[소프트웨어 프로세스 성숙도: SPICE와 CMM/CMMI](2025-11-12-software-quality-model-3.md)
+
+</div>

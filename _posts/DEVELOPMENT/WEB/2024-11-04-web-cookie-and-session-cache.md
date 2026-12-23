@@ -133,7 +133,7 @@ tags: [web, php]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[WEB\] 로그인 로직](2024-11-03-WEB-Login-Logic.md)
+[\[WEB\] 로그인 로직](2024-11-03-web-login-logic.md)
 [Web Security](../../../_unstaged/SECURITY/정보시/기말고사/8_Web_Security.md)
 
 </div>

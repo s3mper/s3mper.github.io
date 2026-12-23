@@ -240,6 +240,6 @@ BREAKING CHANGE: Clients must send offset/limit instead of page/size.
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GIT\] Git 명령어 정리](../../../_unstaged/TOOLS_AND_BLOG/GIT/2022-02-27-Git-Commands.md)
+[\[GIT\] Git 명령어 정리](2022-02-27-git-commands.md)
 
 </div>

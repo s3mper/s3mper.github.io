@@ -88,7 +88,7 @@ tags: [network]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 교환(Switching)](2023-01-27-Network-Switching.md)
-[\[NETWORK\] 네트워크 근거리 통신 기술](2023-01-31-Network-LAN.md)
+[\[NETWORK\] 교환(Switching)](2023-01-27-network-switching.md)
+[\[NETWORK\] 네트워크 근거리 통신 기술](2023-01-31-network-lan.md)
 
 </div>

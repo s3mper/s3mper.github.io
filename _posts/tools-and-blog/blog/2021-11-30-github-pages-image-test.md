@@ -71,7 +71,8 @@ cdn 이용하기
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] github.io 만들기 2](2021-11-30-Github-Pages-Making-2.md)
-[\[GITHUB PAGES\] github.io 만들면서 느낀 점](2021-11-30-Github-Pages-Making-3.md)
+[\[GITHUB PAGES\] github.io 만들기 2](2021-11-30-github-pages-making-2.md)
+[\[GITHUB PAGES\] github.io 만들면서 느낀 점](2021-11-30-github-pages-making-3.md)
+[\[Obsidian\] Clear Unused Images로 미사용 이미지 정리하기](../obsidian/2026-04-14-clear-unused-images.md)
 
 </div>

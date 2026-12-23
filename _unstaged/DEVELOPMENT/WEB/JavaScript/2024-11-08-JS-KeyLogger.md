@@ -28,3 +28,9 @@ tags: [web, js]
 - hianna. 「input 입력값 가져와서 출력하기」. [Tistory](https://hianna.tistory.com/411)
 - apost.dev. 「원문」. [apost.dev](https://apost.dev/962/)
 - 971126chr. 「원문」. [Velog](https://velog.io/@971126chr/Javascript%EC%99%80-HTML-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트로 DOM 요소에 접근하고 조작하기](../../../../_posts/DEVELOPMENT/JS/2024-12-26-js-dom-handle.md)
+
+</div>

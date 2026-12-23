@@ -122,3 +122,10 @@ AVDH는 특정 시점에 깊게 분석하는 도구이고, 지속적인 코드 �
 * **CodeMender:** 개발 과정에서 지속적인 스캔·우선순위 지정·패치·모니터링
 
 원문 기사: [SSLC 테크토크](https://sslc.kr/board/news/1709)
+
+<div class="obsidian-links" style="display: none;">
+
+[AI의 보안 활용과 사이버 위협](../../../../_posts/SECURITY/security-fundamentals/2025-09-27-ai-and-security.md)
+[동적 위어드 머신 프로그래밍(Dynamic Weird Machine Programming, DWMP)](../../동적%20위어드%20머신%20프로그래밍%28Dynamic%20Weird%20Machine%20Programming,%20DWMP%29.md)
+
+</div>

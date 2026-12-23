@@ -79,7 +79,7 @@ tags: [os, process]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[OS\] OS](2025-04-19-OS.md)
-[\[OS\] Process API](2025-04-22-OS-Process-API.md)
+[\[OS\] OS](2025-04-19-os.md)
+[\[OS\] Process API](2025-04-22-os-process-api.md)
 
 </div>

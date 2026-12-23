@@ -11,3 +11,9 @@
 - [4_Asymmetrickey](4_Asymmetrickey.md)
 - [SSL & TLS](6_TLS.md)
 - [Ch.5 전자결제(Payment Systems)](Payment_Systems.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[SECURITY\] Shamir's Secret Sharing](Shamir's%20Secret%20Sharing.md)
+
+</div>

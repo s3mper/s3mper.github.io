@@ -260,3 +260,9 @@ tags: [software-design, software-quality]
 - continuetochallenge. 「(소프트웨어공학) McCall의 품질 모델」. [Tistory](https://continuetochallenge.tistory.com/186)
 - GeeksforGeeks. 「Boehm's Software Quality Model」. [GeeksforGeeks](https://www.geeksforgeeks.org/software-engineering/boehms-software-quality-model/)
 - Bitew, N., & Singh, J. (2019). 「A Study on Software Quality Factors and Metrics to Enhance Software Quality Assurance」. Figure 4, _Boehm Software Quality Model_. [ResearchGate](https://www.researchgate.net/figure/Boehm-software-quality-model_fig3_337550373)
+
+<div class="obsidian-links" style="display: none;">
+
+[소프트웨어 품질의 개념과 품질 관리](2025-11-12-software-quality.md)
+
+</div>

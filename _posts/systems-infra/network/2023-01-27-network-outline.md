@@ -101,6 +101,6 @@ IEEE 802에서 신호(Signal)가 전송되는 거리에 따라 네트워크를 �
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 교환(Switching)](2023-01-27-Network-Switching.md)
+[\[NETWORK\] 교환(Switching)](2023-01-27-network-switching.md)
 
 </div>

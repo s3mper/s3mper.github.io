@@ -528,7 +528,7 @@ graph LR
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 논증(Argument)](2026-03-23-Argument.md)
-[\[LOGIC\] 언어와 정의](2026-03-23-Language-and-Definition.md)
+[\[LOGIC\] 논증(Argument)](2026-03-23-argument.md)
+[\[LOGIC\] 언어와 정의](2026-03-23-language-and-definition.md)
 
 </div>

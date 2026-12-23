@@ -872,4 +872,4 @@ HTTP를 공부할 때 가장 먼저 잡아야 할 건 6개야.
 
 ## 관련 문서
 
-- [\[NETWORK\] HTTP](../../../_posts/SYSTEMS_INFRA/NETWORK/2024-10-23-HTTP.md)
+- [\[NETWORK\] HTTP](../../../_posts/systems-infra/network/2024-10-23-http.md)

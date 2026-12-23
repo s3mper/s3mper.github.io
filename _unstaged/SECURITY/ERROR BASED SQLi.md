@@ -43,3 +43,9 @@ WHERE RNUM=1
 
 RNUM이 아니면 행을 제거함
 → 고정해주는 작업
+
+<div class="obsidian-links" style="display: none;">
+
+[MySQL Error-Based SQL Injection의 원리와 오류 활용](../../_posts/SECURITY/security-fundamentals/2024-11-28-error-based-sql-injection.md)
+
+</div>

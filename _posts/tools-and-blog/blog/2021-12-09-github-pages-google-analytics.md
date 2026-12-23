@@ -94,7 +94,7 @@ tags: [blog, github-pages]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] github.io 만들면서 느낀 점](2021-11-30-Github-Pages-Making-3.md)
-[\[GITHUB PAGES\] Date Format 변경하기](2024-10-26-Github-Pages-Header-Date-Format-Changing.md)
+[\[GITHUB PAGES\] github.io 만들면서 느낀 점](2021-11-30-github-pages-making-3.md)
+[\[GITHUB PAGES\] Date Format 변경하기](2024-10-26-github-pages-header-date-format-changing.md)
 
 </div>

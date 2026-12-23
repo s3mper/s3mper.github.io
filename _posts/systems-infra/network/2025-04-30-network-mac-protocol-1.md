@@ -289,7 +289,7 @@ CSMA/CA: 충돌 회피를 위한 프로토콜로, 주로 무선 LAN에서 사용
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] MAC 계층](2025-04-24-Network-MAC.md)
-[\[NETWORK\] MAC Protocol 2](2025-04-30-Network-MAC-Protocol-2.md)
+[\[NETWORK\] MAC 계층](2025-04-24-network-mac.md)
+[\[NETWORK\] MAC Protocol 2](2025-04-30-network-mac-protocol-2.md)
 
 </div>

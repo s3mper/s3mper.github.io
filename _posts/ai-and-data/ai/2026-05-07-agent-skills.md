@@ -471,3 +471,9 @@ hooks
 - OpenAI Developers. 「Agent Skills」. [OpenAI Developers](https://developers.openai.com/codex/skills)
 - goddaehee. 「클로드 스킬(Claude Skills) 사용방법 - Docs,Pptx,Xlsx 스킬 활용 + Custom Skill 등록 해보기」. [Tistory](https://goddaehee.tistory.com/411)
 - AITMPL. 「Skills」. [AITMPL](https://www.aitmpl.com/skills)
+
+<div class="obsidian-links" style="display: none;">
+
+[AI의 보안 활용과 사이버 위협](../../SECURITY/security-fundamentals/2025-09-27-ai-and-security.md)
+
+</div>

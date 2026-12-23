@@ -231,7 +231,7 @@ MySQL은 위치와 도형 정보를 저장하는 공간 자료형을 지원한�
 
 <div class="obsidian-links" style="display: none;">
 
-[\[MySQL\] 간단한 SQL Query문](2024-10-23-MySQL-SQL.md)
-[\[MySQL\] 특정 개수의 값 출력](2024-11-28-SQL-Top-Limit.md)
+[\[MySQL\] 간단한 SQL Query문](2024-10-23-mysql-sql.md)
+[\[MySQL\] 특정 개수의 값 출력](2024-11-28-mysql-top-limit.md)
 
 </div>

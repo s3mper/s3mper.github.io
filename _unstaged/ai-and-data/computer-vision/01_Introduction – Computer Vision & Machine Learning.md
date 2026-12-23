@@ -137,3 +137,9 @@
 ## 관련 문서
 
 - [Linear Model (Linear Classifiers)](02_Linear%20Model%20%28Linear%20Classifiers%29.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[Principal_Component_Analysis](../aim/Principal_Component_Analysis.md)
+
+</div>

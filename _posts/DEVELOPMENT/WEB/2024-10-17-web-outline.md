@@ -159,7 +159,7 @@ c.txt 파일 열기 위해서 url을 어케 입력해야 할까?
 
 <div class="obsidian-links" style="display: none;">
 
-[\[WEB\] 웹 서버 실습](2024-10-17-Web-Server-Practice.md)
+[\[WEB\] 웹 서버 실습](2024-10-17-web-server-practice.md)
 [Install Apache, PHP, MySQL](../../../_unstaged/DEVELOPMENT/WEB/2022-02-14-Apache-PHP-MySQL.md)
 
 </div>

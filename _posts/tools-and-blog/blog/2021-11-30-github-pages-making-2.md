@@ -223,7 +223,7 @@ gemfile에 `gem 'bigdecimal', '1.3.5.'`를 기입하자 마법처럼 다른 오�
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] github.io 만들기 1](2021-11-02-Github-Pages-Making-1.md)
-[\[GITHUB PAGES\] Image Test](2021-11-30-Github-Pages-Image-Test.md)
+[\[GITHUB PAGES\] github.io 만들기 1](2021-11-02-github-pages-making-1.md)
+[\[GITHUB PAGES\] Image Test](2021-11-30-github-pages-image-test.md)
 
 </div>

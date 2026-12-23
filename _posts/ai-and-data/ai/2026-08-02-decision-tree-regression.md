@@ -387,3 +387,9 @@ plt.show()
 - zephyrus1111. 「9. 의사결정나무(Decision Tree)에 대해서 알아보자 with Python」. [Tistory](https://zephyrus1111.tistory.com/124)
 - zephyrus1111. 「DecisionTreeClassifier와 DecisionTreeRegressor」. [Tistory](https://zephyrus1111.tistory.com/227)
 - moogie. 「[Regression & Classifcation] Decision Tree」. [Tistory](https://moogie.tistory.com/144#2.%20%EB%85%B8%EB%93%9C%20%EB%B6%88%EC%88%9C%EB%8F%84%20%EC%A7%80%ED%91%9C-1-1)
+
+<div class="obsidian-links" style="display: none;">
+
+[데이터 과학 기초 정리](2022-10-24-data-science-outline.md)
+
+</div>

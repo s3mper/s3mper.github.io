@@ -32,3 +32,9 @@
 
 
 - 리플랙션 api
+
+<div class="obsidian-links" style="display: none;">
+
+[\[Web\] 쿠키, 세션과 캐시의 역할과 차이](../_posts/DEVELOPMENT/WEB/2024-11-04-web-cookie-and-session-cache.md)
+
+</div>

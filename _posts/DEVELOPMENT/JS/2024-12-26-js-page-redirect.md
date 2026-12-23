@@ -45,3 +45,9 @@ location.replace("example.com"); // 뒤로 가기 불가능
 - W3Schools. 「How TO - Redirect to Another Webpage」. [W3Schools](https://www.w3schools.com/howto/howto_js_redirect_webpage.asp)
 - Geeksforgeeks. 「How to Redirect to Another Webpage using JavaScript?」. [Geeksforgeeks](https://www.geeksforgeeks.org/how-to-redirect-to-another-webpage-using-javascript/)
 - Semrush. 「JavaScript Redirect: How to Redirect to a New URL」. [Semrush](https://www.semrush.com/blog/javascript-redirect/)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트로 DOM 요소에 접근하고 조작하기](2024-12-26-js-dom-handle.md)
+
+</div>

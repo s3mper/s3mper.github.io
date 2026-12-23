@@ -226,7 +226,7 @@ tags: [network]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 네트워크(Network)란?](2023-01-27-Network-Outline.md)
-[\[NETWORK\] 네트워크 통신망(Network Topology)](2023-01-27-Network-Topology.md)
+[\[NETWORK\] 네트워크(Network)란?](2023-01-27-network-outline.md)
+[\[NETWORK\] 네트워크 통신망(Network Topology)](2023-01-27-network-topology.md)
 
 </div>

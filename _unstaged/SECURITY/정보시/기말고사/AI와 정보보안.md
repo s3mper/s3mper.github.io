@@ -72,3 +72,9 @@
 - 한계
     - 비정상 = 공격이 아닐 수도 → **오탐(False Positive)이 많이 발생**.
     - 실제 운영 시, SOC 인력 피로도 증가 → 튜닝·검증 필수.
+
+<div class="obsidian-links" style="display: none;">
+
+[AI의 보안 활용과 사이버 위협](../../../../_posts/SECURITY/security-fundamentals/2025-09-27-ai-and-security.md)
+
+</div>

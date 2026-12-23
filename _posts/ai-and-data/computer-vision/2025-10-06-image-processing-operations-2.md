@@ -260,7 +260,7 @@ permalink: /image-processing-operations-2/
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] 영상 처리 연산 1](2025-10-05-Image-Processing-Operatios-1.md)
-[\[COMPUTER VISION\] Edge](2025-10-07-Edge.md)
+[\[COMPUTER VISION\] 영상 처리 연산 1](2025-10-05-image-processing-operations-1.md)
+[\[COMPUTER VISION\] Edge](2025-10-07-edge.md)
 
 </div>

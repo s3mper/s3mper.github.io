@@ -155,3 +155,9 @@ RPC 자체가 하나의 전송 프로토콜인 것은 아니며, 구체적인 �
 - JSON-RPC. 「JSON-RPC 2.0 Specification」. [JSON-RPC](https://www.jsonrpc.org/specification)
 - Microsoft Learn. 「Microsoft Learn — Remote Procedure Call」. [Microsoft Learn](https://learn.microsoft.com/windows/win32/rpc/rpc-start-page)
 - Tanenbaum, A. S., & Van Steen, M. 「Distributed Systems: Principles and Paradigms」. Pearson.
+
+<div class="obsidian-links" style="display: none;">
+
+[네트워크 프로토콜과 OSI·TCP/IP 계층 모델](../../../../_posts/systems-infra/network/2025-04-03-network-protocol.md)
+
+</div>

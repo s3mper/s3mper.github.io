@@ -164,3 +164,9 @@ Pretext는 **“브라우저 줄바꿈과 최대한 비슷한 결과를 얻기 �
 [7]: https://github.com/chenglou/pretext/blob/main/src/measurement.ts "pretext/src/measurement.ts at main · chenglou/pretext · GitHub"
 [8]: https://github.com/chenglou/pretext/blob/main/src/line-break.ts "pretext/src/line-break.ts at main · chenglou/pretext · GitHub"
 [9]: https://github.com/chenglou/pretext/blob/main/DEVELOPMENT.md "pretext/DEVELOPMENT.md at main · chenglou/pretext · GitHub"
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] Umbrella Text Reflow: Pretext 텍스트 배치 데모](../../../../_posts/DEVELOPMENT/JS/2026-04-16-umbrella-reflow.md)
+
+</div>

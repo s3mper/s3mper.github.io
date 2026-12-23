@@ -186,7 +186,7 @@ pre 태그를 사용하지 않고 캡처해서 이미지로 업로드하니 정�
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] 구글 애널리틱스 적용하기](2021-12-09-Github-Pages-Google-Analytics.md)
-[\[GITHUB PAGES\] Google Search 등록하기](2024-11-22-Github-Pages-Google-Search-Console.md)
+[\[GITHUB PAGES\] 구글 애널리틱스 적용하기](2021-12-09-github-pages-google-analytics.md)
+[\[GITHUB PAGES\] Google Search 등록하기](2024-11-22-github-pages-google-search-console.md)
 
 </div>

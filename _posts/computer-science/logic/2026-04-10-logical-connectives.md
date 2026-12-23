@@ -223,7 +223,8 @@ tags: [logic]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 비형식적 오류](2026-04-06-Informal-Error.md)
-[\[LOGIC\] 논리적 연결사 2](2026-04-10-The-Symbolization-of-Everyday-Language.md)
+[\[LOGIC\] 비형식적 오류](2026-04-06-informal-error.md)
+[\[LOGIC\] 논리적 연결사 2](2026-04-10-the-symbolization-of-everyday-language.md)
+[\[Discrete Math\] 이산수학 논리: 명제, 논리 연산과 한정자](../discrete-mathematics/2022-10-07-discrete-mathematics-logic.md)
 
 </div>

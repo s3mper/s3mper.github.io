@@ -450,3 +450,9 @@ for each next segment:
 원하면 다음 답변에서는 이어서 `normalizeLineStartInChunk`, `findChunkIndexForStart`, `emitEmptyChunk`, `updatePendingBreakForWholeSegment`까지 포함해서 **cursor/chunk 기준 상태 머신**처럼 도식화해줄게.
 
 [1]: https://github.com/chenglou/pretext/blob/main/src/line-break.ts "pretext/src/line-break.ts at main · chenglou/pretext · GitHub"
+
+<div class="obsidian-links" style="display: none;">
+
+[pretext2](pretext2.md)
+
+</div>

@@ -69,3 +69,9 @@ history.pushState(null, null, 'abracadabra') // hostname은 변경할 수 없지
 - Tempmail. 「JavaScript를 사용하여 동적으로 URL 변경」. [Tempmail](https://www.tempmail.us.com/ko/javascript/%ED%8E%98%EC%9D%B4%EC%A7%80%EB%A5%BC-%EB%8B%A4%EC%8B%9C-%EB%A1%9C%EB%93%9C%ED%95%98%EC%A7%80-%EC%95%8A%EA%B3%A0-javascript%EC%97%90%EC%84%9C-url-%EC%88%98%EC%A0%95)
 - hianna. 「[Javascript] 현재 페이지 URL 가져오기」. [Tistory](https://hianna.tistory.com/464)
 - jintaewoo. 「history.pushState 사용하기」. [Tistory](https://jintaewoo.tistory.com/13)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트로 웹페이지 리디렉션하기](2024-12-26-js-page-redirect.md)
+
+</div>

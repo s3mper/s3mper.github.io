@@ -38,7 +38,7 @@ C: 관계 연산(Relational Operations)
 
 <div class="obsidian-links" style="display: none;">
 
-[\[DATABASE\] DBS(DataBase System)란?](2025-04-01-Database-DBS.md)
-[\[DATABASE\] 관계 제약(Relational Constraints)이란?](2025-04-01-Database-Relational-Constraints.md)
+[\[DATABASE\] DBS(DataBase System)란?](2025-04-01-database-dbs.md)
+[\[DATABASE\] 관계 제약(Relational Constraints)이란?](../../../_unstaged/computer-science/database/2025-04-01-database-relational-constraints.md)
 
 </div>

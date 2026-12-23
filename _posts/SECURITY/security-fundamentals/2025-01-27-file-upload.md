@@ -167,8 +167,9 @@ double extension (이중확장자)
 
 <div class="obsidian-links" style="display: none;">
 
-[\[CTF\] Dreamhack 문제 풀이: Image Uploader](../CTF/2026-02-24-Image-Uploader.md)
-[\[SECURITY\] WEB 취약점](2025-02-21-WEB-Secure-Weak-Points.md)
-[\[Dreamhack\] PTML](../../../_unstaged/SECURITY/CTF/2026-07-24-PTML.md)
+[\[CTF\] Dreamhack 문제 풀이: Image Uploader](../CTF/2026-02-24-image-uploader.md)
+[\[SECURITY\] WEB 취약점](2025-02-21-web-secure-weak-points.md)
+\[Dreamhack\] PTML (원본 확인 필요)
+[\[Dreamhack\] 거북이 풀이](../CTF/2026-02-14-turtle.md)
 
 </div>

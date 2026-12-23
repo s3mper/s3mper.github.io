@@ -79,6 +79,6 @@ tags: [computer-vision]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] 획득과 표현](2025-10-02-Acquisition-and-Representation.md)
+[\[COMPUTER VISION\] 획득과 표현](2025-10-02-acquisition-and-representation.md)
 
 </div>

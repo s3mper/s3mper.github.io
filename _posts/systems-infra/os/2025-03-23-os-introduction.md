@@ -361,6 +361,7 @@ int main(int argc, char *argv[]) {
 
 <div class="obsidian-links" style="display: none;">
 
-[\[OS\] OS](2025-04-19-OS.md)
+[\[OS\] OS](2025-04-19-os.md)
+[컴퓨터 구조 기초: CPU와 MIPS 명령어](../cod/2022-09-30-cod-outline.md)
 
 </div>

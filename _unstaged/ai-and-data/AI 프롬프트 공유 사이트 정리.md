@@ -79,3 +79,9 @@
 |5위|[X](https://x.com/)|최신 AI 활용 사례 및 프롬프트 발굴|
 
 현재 진행 중인 프론트엔드·백엔드 개발 프로젝트에는 **Prompts.chat, Skills.sh, Awesome Cursor Rules** 세 곳을 우선 추천합니다.
+
+<div class="obsidian-links" style="display: none;">
+
+[AI 코딩 프롬프트 TOP 3](AI%20코딩%20프롬프트%20TOP%203.md)
+
+</div>

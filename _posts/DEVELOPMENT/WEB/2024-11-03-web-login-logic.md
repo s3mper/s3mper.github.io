@@ -228,8 +228,8 @@ function login8($conn, $user_id, $user_pw) {
 
 <div class="obsidian-links" style="display: none;">
 
-[\[WEB\] 웹 서버 실습](2024-10-17-Web-Server-Practice.md)
-[\[WEB\] 쿠키와 세션 (ft. 캐시)](2024-11-04-WEB-Cookie-and-Session-Cache.md)
+[\[WEB\] 웹 서버 실습](2024-10-17-web-server-practice.md)
+[\[WEB\] 쿠키와 세션 (ft. 캐시)](2024-11-04-web-cookie-and-session-cache.md)
 [\[WEB\] 로그인이란?](../../../_unstaged/DEVELOPMENT/WEB/2024-10-30-WEB-Login-Outline.md)
 
 </div>

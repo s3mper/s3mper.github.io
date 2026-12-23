@@ -110,7 +110,7 @@ tags: [computer-vision, image-processing]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] 컴퓨터 비전](2025-10-01-Computer-Vision.md)
-[\[COMPUTER VISION\] Color](2025-10-03-Color.md)
+[\[COMPUTER VISION\] 컴퓨터 비전](2025-10-01-computer-vision.md)
+[\[COMPUTER VISION\] Color](2025-10-03-color.md)
 
 </div>

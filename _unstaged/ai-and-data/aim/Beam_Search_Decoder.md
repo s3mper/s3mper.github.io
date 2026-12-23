@@ -105,3 +105,9 @@ Beam Size ↑, 더 좋은 문장을 찾을 확률 ↑, 계산량 ↑
 
 - [\[논문 리뷰\] Sequence to Sequence Learning with Neural Networks](Sequence_to_Sequence_Learning_with_Neural_Networks.md)
 - [Bilingual_Evaluation_Understudy_Score(BLEU 점수)](Bilingual_Evaluation_Understudy_Score.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[NVIDIA Nemotron 3.5 Transcribe 30B-A4B](../NVIDIA%20Nemotron%203.5%20Transcribe%2030B-A4B.md)
+
+</div>

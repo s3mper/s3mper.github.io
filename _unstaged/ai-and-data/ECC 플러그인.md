@@ -122,3 +122,9 @@ Codex에서는 ECC의 개념과 구성 요소를 다음과 같이 활용할 수 
 ## 8. 한 줄 요약
 
 **ECC는 AI에게 코드를 작성시키는 도구를 넘어, 계획·구현·테스트·리뷰·보안 점검·기억 관리를 하나의 개발 프로세스로 묶어 주는 AI 코딩 에이전트용 자동화 프레임워크입니다.**
+
+<div class="obsidian-links" style="display: none;">
+
+[Codex와 Obsidian 연계 활용](Codex와%20Obsidian%20연계%20활용.md)
+
+</div>

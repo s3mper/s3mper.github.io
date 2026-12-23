@@ -136,6 +136,6 @@ console.log(logHello()); // undefined
 
 <div class="obsidian-links" style="display: none;">
 
-[\[JS\] 함수(Function) 2](2026-03-21-JavaScript-Function-2.md)
+[\[JS\] 함수(Function) 2](2026-03-21-javascript-function-2.md)
 
 </div>

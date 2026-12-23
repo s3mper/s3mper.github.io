@@ -55,7 +55,7 @@ git push
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] Image Test](2021-11-30-Github-Pages-Image-Test.md)
-[\[GITHUB PAGES\] 구글 애널리틱스 적용하기](2021-12-09-Github-Pages-Google-Analytics.md)
+[\[GITHUB PAGES\] Image Test](2021-11-30-github-pages-image-test.md)
+[\[GITHUB PAGES\] 구글 애널리틱스 적용하기](2021-12-09-github-pages-google-analytics.md)
 
 </div>

@@ -80,4 +80,4 @@ AddHandler application/x-httpd-php .php
 
 ## 관련 문서
 
-- [\[WEB\] 웹 개요](../../../_posts/DEVELOPMENT/WEB/2024-10-17-Web-Outline.md)
+- [\[WEB\] 웹 개요](../../../_posts/DEVELOPMENT/WEB/2024-10-17-web-outline.md)

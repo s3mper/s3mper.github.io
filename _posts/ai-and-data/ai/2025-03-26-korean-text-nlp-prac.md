@@ -360,7 +360,7 @@ plt.draw()
 
 <div class="obsidian-links" style="display: none;">
 
-[\[AI\] 한글 텍스트 데이터 토큰화(Tokenization)](2025-03-17-Korean-Tokenization.md)
-[\[AI\] 한글 텍스트 자연어 처리 실습 2](2025-04-14-Korean-Text-NLP-Prac-2.md)
+[\[AI\] 한글 텍스트 데이터 토큰화(Tokenization)](2025-03-17-korean-tokenization.md)
+[\[AI\] 한글 텍스트 자연어 처리 실습 2](2025-04-14-korean-text-nlp-prac-2.md)
 
 </div>

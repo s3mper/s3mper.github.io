@@ -174,9 +174,9 @@ CORS 정책이 잘 적용되어 있지 않다 -> 공격자 서버 만들어서 �
 - ayj412. 「원문」. [네이버 블로그](https://blog.naver.com/ayj412/221451212883)
 <div class="obsidian-links" style="display: none;">
 
-[\[CTF\] CTF 문제 풀이: CSRF 취약점 1](../CTF/2025-01-11-CTF-CSRF-1.md)
-[\[SECURITY\] WEB 취약점](2025-02-21-WEB-Secure-Weak-Points.md)
+[\[CTF\] CTF 문제 풀이: CSRF 취약점 1](../../../_unstaged/SECURITY/2025-01-11-ctf-csrf-1.md)
+[\[SECURITY\] WEB 취약점](2025-02-21-web-secure-weak-points.md)
 [Web Security](../../../_unstaged/SECURITY/정보시/기말고사/8_Web_Security.md)
-[여기, 내 자리](../../../_unstaged/SECURITY/CTF/here-my-seat.md)
+여기, 내 자리 (원본 확인 필요)
 
 </div>

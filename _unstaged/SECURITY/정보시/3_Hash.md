@@ -65,4 +65,4 @@
 - [목차](2_Symmetrickey.md)
 - [4_Asymmetrickey](4_Asymmetrickey.md)
 - [Message Authentication Code, MAC 검증](Message%20Authentication%20Code%20MAC.md)
-- [\[SECURITY\] OTP란?](../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2026-01-05-One-Time-Password.md)
+- [\[SECURITY\] OTP란?](../../../_posts/SECURITY/security-fundamentals/2026-01-05-one-time-password.md)

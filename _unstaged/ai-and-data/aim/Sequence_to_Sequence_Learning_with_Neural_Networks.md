@@ -77,7 +77,7 @@ RNN은 **입력과 출력의 정렬이 미리 알려져 있는 경우에는 시�
 
 $p(y_1, \ldots, y_{T'} | x_1, \ldots, x_T) = \prod_{t=1}^{T'} p(y_t | v, y_1, \ldots, y_{t-1})$
 
-이 식에서, 각 분포 $p(y_t | v, y_1, \ldots, y_{t-1})$는 어휘 전체에 대한 **[소프트맥스](../../../_posts/AI_AND_DATA/AI/2026-08-03-Softmax-Function.md)로 표현**된다. 우리는 Graves 의 LSTM 공식을 사용한다. 또한 **각 문장이 특별한 문장 종료 심볼 “`<EOS>`”로 끝나도록 요구**하는데, 이것은 모델이 가능한 모든 길이의 시퀀스에 대한 분포를 정의할 수 있게 한다. 전체 구조는 그림 1에 개략적으로 나타나 있으며, 여기서 LSTM은 “A”, “B”, “C”, “`<EOS>`”의 표현을 계산한 후, 이를 사용해 “W”, “X”, “Y”, “Z”, “`<EOS>`”의 확률을 계산한다.
+이 식에서, 각 분포 $p(y_t | v, y_1, \ldots, y_{t-1})$는 어휘 전체에 대한 **[소프트맥스](../../../_posts/ai-and-data/ai/2026-08-03-softmax-function.md)로 표현**된다. 우리는 Graves 의 LSTM 공식을 사용한다. 또한 **각 문장이 특별한 문장 종료 심볼 “`<EOS>`”로 끝나도록 요구**하는데, 이것은 모델이 가능한 모든 길이의 시퀀스에 대한 분포를 정의할 수 있게 한다. 전체 구조는 그림 1에 개략적으로 나타나 있으며, 여기서 LSTM은 “A”, “B”, “C”, “`<EOS>`”의 표현을 계산한 후, 이를 사용해 “W”, “X”, “Y”, “Z”, “`<EOS>`”의 확률을 계산한다.
 
 3. <font color="#ff0000">LSTM 도입</font>
 	- <font color="#ff0000"><b>LSTM</b>은 장기 의존성을 다룰 수 있어 이 문제를 해결할 수 있음.</font>
@@ -218,7 +218,7 @@ LSTM은 장기 의존성을 가진 문제를 해결할 수 있지만, 우리는 
 | **총 학습 epoch**                     | 7.5 epoch                                                                             |
 | **배치 크기 (Batch Size)**             | 128개 시퀀스                                                                              |
 | **그래디언트 스케일링**                     | 그래디언트 ( g ) 의 norm ( $s = \|\|g\|\|_2$)                                               |
-| **Gradient Vanishing / Exploding** | 소실 문제는 적지만, 폭발 방지 위해 **[gradient clipping](../../../_posts/AI_AND_DATA/AI/2025-11-11-Gradient-Clipping.md) 적용**             |
+| **Gradient Vanishing / Exploding** | 소실 문제는 적지만, 폭발 방지 위해 **[gradient clipping](../../../_posts/ai-and-data/ai/2025-11-11-gradient-clipping.md) 적용**             |
 | **문장 길이 처리**                       | 문장 길이 다양 (20~100+ 단어). 짧은 문장이 많아 비효율 발생 → **비슷한 길이의 문장끼리 묶어서 미니배치 구성** → **2배 속도 향상** |
 
 ### 3.5. Parallelization 병렬화

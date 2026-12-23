@@ -511,3 +511,9 @@ layoutNextLineRange(prepared, start, maxWidth)
 
 [1]: https://github.com/chenglou/pretext/blob/main/src/layout.ts "pretext/src/layout.ts at main · chenglou/pretext · GitHub"
 [2]: https://raw.githubusercontent.com/chenglou/pretext/main/src/layout.ts "raw.githubusercontent.com"
+
+<div class="obsidian-links" style="display: none;">
+
+[pretext](pretext.md)
+
+</div>

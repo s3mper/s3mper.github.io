@@ -90,7 +90,7 @@ _사용자 계정명: 패스워드: 사용자 계정 uid: 사용자 계정 group
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 부트로더 grub에 대한 설명과 실행레벨 설명](2022-02-18-Linux-Bootloader.md)
-[\[LINUX\] 디렉토리 조작명령어 설명 및 실습](2022-02-27-Linux-Directory-Manipulation-Commands.md)
+[\[LINUX\] 부트로더 grub에 대한 설명과 실행레벨 설명](2022-02-18-linux-bootloader.md)
+[\[LINUX\] 디렉토리 조작명령어 설명 및 실습](2022-02-27-linux-directory-manipulation-commands.md)
 
 </div>

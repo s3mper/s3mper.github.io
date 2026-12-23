@@ -152,7 +152,7 @@ permalink: /image-processing-operations-1/
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] Histogram](2025-10-04-Histogram.md)
-[\[COMPUTER VISION\] 영상 처리 연산 2](2025-10-06-Image-Processing-Operatios-2.md)
+[\[COMPUTER VISION\] Histogram](2025-10-04-histogram.md)
+[\[COMPUTER VISION\] 영상 처리 연산 2](2025-10-06-image-processing-operations-2.md)
 
 </div>

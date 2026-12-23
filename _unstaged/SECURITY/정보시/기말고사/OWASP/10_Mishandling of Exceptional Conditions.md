@@ -115,3 +115,9 @@ OWASP가 제시하는 권고와 주변 해설을 합쳐 보면, 핵심 키워드
 
 - [Logging & Alerting Failures](09_Logging%20&%20Alerting%20Failures.md)
 - [\[SECURITY\] Mishandling of Exceptional Conditions](Mishandling-of-Exceptional-Conditions.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[PHP\] PHP 에러 처리](../../../../DEVELOPMENT/WEB/PHP/2024-10-23-PHP-Error-Handle.md)
+
+</div>

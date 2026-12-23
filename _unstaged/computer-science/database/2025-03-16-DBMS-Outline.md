@@ -107,3 +107,9 @@ tags: [database]
 
 - Wikipedia. 「파일 시스템」. [Wikipedia](https://ko.wikipedia.org/wiki/%ED%8C%8C%EC%9D%BC_%EC%8B%9C%EC%8A%A4%ED%85%9C)
 - jvioonpe. 「[데이터베이스 기본] 외부/개념/내부 스키마와 데이터 독립성」. [네이버 블로그](https://blog.naver.com/jvioonpe/220353582460)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[Database\] 데이터베이스의 개념, 특성과 구성 요소](../../../_posts/computer-science/database/2025-03-16-database-outline.md)
+
+</div>

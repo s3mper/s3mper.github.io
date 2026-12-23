@@ -80,3 +80,9 @@ packet filtering/classification
 
 - [9. 네트워크 보안](9_Network_Security.md)
 - [High Availability](High%20Availability.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[17_Web_Security](기말고사/17_Web_Security.md)
+
+</div>

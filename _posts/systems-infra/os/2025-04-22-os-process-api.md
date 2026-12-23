@@ -67,6 +67,7 @@ macOS 등에서 MenuMeters 같은 GUI 유틸리티 활용 가능
 
 <div class="obsidian-links" style="display: none;">
 
-[\[OS\] Process](2025-04-22-OS-Process.md)
+[\[OS\] Process](2025-04-22-os-process.md)
+[운영체제 학습 노트: 프로세스 API와 직접 실행](2025-04-19-os.md)
 
 </div>

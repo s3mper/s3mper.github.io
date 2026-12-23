@@ -126,7 +126,7 @@ extractvalue()는 XML(xml_frag 인수)과 XPath 표현식(xpath_expr 인수), �
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] SQL Injection 정리](2024-11-14-SQL-Injection.md)
-[\[CTF\] CTF 문제 풀이: Error Based SQL Injection](../CTF/2024-11-28-CTF-SQL-Injection-5.md)
+[\[SECURITY\] SQL Injection 정리](2024-11-14-sql-injection.md)
+[\[CTF\] CTF 문제 풀이: Error Based SQL Injection](../../../_unstaged/SECURITY/2024-11-28-ctf-sql-injection-5.md)
 
 </div>

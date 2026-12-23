@@ -431,7 +431,7 @@ drwx------ user1/user1 0 2017-02-11 01:33 /home/user1/
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] Redirection](2022-03-07-Linux-Redirection.md)
-[\[LINUX\] 리눅스 마스터 2급 기출 문제](2022-06-29-Linux-Master-Grade-2-CBT-2.md)
+[\[LINUX\] Redirection](2022-03-07-linux-redirection.md)
+[\[LINUX\] 리눅스 마스터 2급 기출 문제](2022-06-29-linux-master-grade-2-cbt-2.md)
 
 </div>

@@ -456,3 +456,9 @@ function nextLine(prepared, cursor, maxWidth):
 
 원하면 다음 단계로는 `prepare → analysis.ts → measurement.ts → line-break.ts`를 한 번에 엮어서
 **“문자열 1개가 segment/chunk/width 배열로 변하고, 마지막에 line range로 환원되는 전체 데이터 파이프라인”**을 도식처럼 정리해줄게.
+
+<div class="obsidian-links" style="display: none;">
+
+[pretext3](pretext3.md)
+
+</div>

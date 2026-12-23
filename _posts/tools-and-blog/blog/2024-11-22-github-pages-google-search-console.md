@@ -118,6 +118,6 @@ tags: [blog, github-pages]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[GITHUB PAGES\] Date Format 변경하기](2024-10-26-Github-Pages-Header-Date-Format-Changing.md)
+[\[GITHUB PAGES\] Date Format 변경하기](2024-10-26-github-pages-header-date-format-changing.md)
 
 </div>

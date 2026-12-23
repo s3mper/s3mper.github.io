@@ -285,7 +285,7 @@ new User("홍길동"); // 에러
 
 <div class="obsidian-links" style="display: none;">
 
-[\[JS\] 함수(Function) 3](2026-03-21-JavaScript-Function-3.md)
-[\[JS\] 함수(Function) 5](2026-03-21-JavaScript-Function-5.md)
+[\[JS\] 함수(Function) 3](2026-03-21-javascript-function-3.md)
+[\[JS\] 함수(Function) 5](2026-03-21-javascript-function-5.md)
 
 </div>

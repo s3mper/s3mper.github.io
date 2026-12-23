@@ -91,6 +91,6 @@ _하드디스크 일부를 메모리처럼 사용하는 기술: 스왑_
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LINUX\] 리눅스 구조 및 배포판의 종류](2022-02-15-Linux-Structures-and-Distribution-Types.md)
+[\[LINUX\] 리눅스 구조 및 배포판의 종류](2022-02-15-linux-structures-and-distribution-types.md)
 
 </div>

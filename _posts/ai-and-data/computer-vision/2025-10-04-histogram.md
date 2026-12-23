@@ -143,7 +143,7 @@ tags: [computer-vision, image-processing]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[COMPUTER VISION\] Color](2025-10-03-Color.md)
-[\[COMPUTER VISION\] 영상 처리 연산 1](2025-10-05-Image-Processing-Operatios-1.md)
+[\[COMPUTER VISION\] Color](2025-10-03-color.md)
+[\[COMPUTER VISION\] 영상 처리 연산 1](2025-10-05-image-processing-operations-1.md)
 
 </div>

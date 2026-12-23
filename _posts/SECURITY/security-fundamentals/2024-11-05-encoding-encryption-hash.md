@@ -125,5 +125,6 @@ Skipjack,
 <div class="obsidian-links" style="display: none;">
 
 [hashlib](../../../_unstaged/DEVELOPMENT/PYTHON/hashlib.md)
+[\[Dreamhack\] Recover 풀이](../CTF/2026-10-15-recover.md)
 
 </div>

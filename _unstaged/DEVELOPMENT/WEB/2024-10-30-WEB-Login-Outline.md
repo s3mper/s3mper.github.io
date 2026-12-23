@@ -350,4 +350,10 @@ OTP 인증 우회 취약점을 방어하기 위해서는 다음과 같은 보안
 
 ## 관련 문서
 
-- [\[WEB\] 로그인 로직](../../../_posts/DEVELOPMENT/WEB/2024-11-03-WEB-Login-Logic.md)
+- [\[WEB\] 로그인 로직](../../../_posts/DEVELOPMENT/WEB/2024-11-03-web-login-logic.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[PHP에서 POST 방식으로 파라미터 전달하기](2024-10-23-php-post.md)
+
+</div>

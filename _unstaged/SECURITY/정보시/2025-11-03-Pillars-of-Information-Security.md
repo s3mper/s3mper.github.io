@@ -89,3 +89,9 @@ tags: [cryptography]
 
 - [목차](1_Introduction.md)
 - [목차](2_Symmetrickey.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[정보보호 기초](../정보보호%20기초.md)
+
+</div>

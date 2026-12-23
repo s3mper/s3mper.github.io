@@ -11,3 +11,9 @@
 이를 통해 **접속 지연을 줄이고 원본 서버의 부하를 분산**할 수 있어.
 
 보안 측면에서는 **DDoS 공격 방어, WAF를 통한 웹 공격 차단, 악성 봇 관리** 등의 역할도 해. 그래서 Akamai를 사용하는 웹사이트는 사용자 요청이 Akamai 서버를 거쳐 원본 서버로 전달될 수 있어.
+
+<div class="obsidian-links" style="display: none;">
+
+[CDN의 원리와 콘텐츠 전송 구조](../../../../_posts/systems-infra/network/2025-11-19-content-delivery-network.md)
+
+</div>

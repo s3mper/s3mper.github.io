@@ -273,3 +273,9 @@
 ## 관련 문서
 
 - [02. 클라우드 보안 정리](Cloud_Security_2.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[클라우드 보안](../../클라우드%20보안.md)
+
+</div>

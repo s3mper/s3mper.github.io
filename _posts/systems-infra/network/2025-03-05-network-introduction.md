@@ -111,7 +111,7 @@ tags: [computer-network, network]
 
 <div class="obsidian-links" style="display: none;">
 
-[\[NETWORK\] 네트워크 근거리 통신 기술](2023-01-31-Network-LAN.md)
-[\[NETWORK\] Protocol이란?](2025-04-03-Network-Protocol.md)
+[\[NETWORK\] 네트워크 근거리 통신 기술](2023-01-31-network-lan.md)
+[\[NETWORK\] Protocol이란?](2025-04-03-network-protocol.md)
 
 </div>

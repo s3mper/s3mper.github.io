@@ -353,7 +353,7 @@ KoNLPy는 여러 한국어 형태소 분석기를 Python에서 사용할 수 있
 
 <div class="obsidian-links" style="display: none;">
 
-[\[AI\] 자연어 처리(NLP)란?](2025-03-25-NLP.md)
-[\[AI\] 한글 텍스트 자연어 처리 실습](2025-03-26-Korean-Text-NLP-Prac.md)
+[\[AI\] 자연어 처리(NLP)란?](2025-03-25-nlp.md)
+[\[AI\] 한글 텍스트 자연어 처리 실습](2025-03-26-korean-text-nlp-prac.md)
 
 </div>

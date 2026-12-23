@@ -82,6 +82,6 @@
 
 ## 관련 문서
 
-- [\[WEB\] 쿠키와 세션 (ft. 캐시)](../../../../_posts/DEVELOPMENT/WEB/2024-11-04-WEB-Cookie-and-Session-Cache.md)
-- [\[SECURITY\] CSRF란?](../../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2025-01-08-CSRF-Outline.md)
-- [\[SECURITY\] XSS란?](../../../../_posts/SECURITY/SECURITY_FUNDAMENTALS/2024-12-11-XSS-Outline.md)
+- [\[WEB\] 쿠키와 세션 (ft. 캐시)](../../../../_posts/DEVELOPMENT/WEB/2024-11-04-web-cookie-and-session-cache.md)
+- [\[SECURITY\] CSRF란?](../../../../_posts/SECURITY/security-fundamentals/2025-01-08-csrf-outline.md)
+- [\[SECURITY\] XSS란?](../../../../_posts/SECURITY/security-fundamentals/2024-12-11-xss-outline.md)

@@ -184,7 +184,7 @@ DBMS 성능 개선(tuning)
 
 <div class="obsidian-links" style="display: none;">
 
-[\[DATABASE\] Database란?](2025-03-16-Database-Outline.md)
-[\[DATABASE\] Data Model이란?](2025-04-01-Database-Data-Model.md)
+[\[DATABASE\] Database란?](2025-03-16-database-outline.md)
+[\[DATABASE\] Data Model이란?](2025-04-01-database-data-model.md)
 
 </div>

@@ -84,3 +84,9 @@ CNN에서 필터 중요도를 측정해 필터 단위로 삭제
 ## 관련 문서
 
 - [CNN: Pooling & Batch Normalization](09_CNN%20–%20Pooling%20&%20Batch%20Normalization.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[Magnitude](../Magnitude.md)
+
+</div>

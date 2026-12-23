@@ -966,6 +966,6 @@ for (path, dirs, files) in os.walk(root_path):
 
 <div class="obsidian-links" style="display: none;">
 
-[\[AI\] 한글 텍스트 자연어 처리 실습](2025-03-26-Korean-Text-NLP-Prac.md)
+[\[AI\] 한글 텍스트 자연어 처리 실습](2025-03-26-korean-text-nlp-prac.md)
 
 </div>

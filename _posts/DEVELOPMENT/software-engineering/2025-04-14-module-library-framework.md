@@ -46,3 +46,9 @@ tags: [software-design, module, package, library, framework]
 - WikiDocs. 「모듈, 패키지, 라이브러리」. [WikiDocs](https://wikidocs.net/188205)
 - joie-kim. 「모듈 VS 라이브러리 VS 프레임워크」. [Github 블로그](https://joie-kim.github.io/Module-Library-Framework/)
 - Tcpschool. 「분할 컴파일」. [Tcpschool](https://tcpschool.com/c/c_complie_module)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[Python\] __future__와 annotations 지연 평가](../PYTHON/2026-07-22-future-module.md)
+
+</div>

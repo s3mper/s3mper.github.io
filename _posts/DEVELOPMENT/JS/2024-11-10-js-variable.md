@@ -253,3 +253,9 @@ let과 마찬가지로 const 선언도 맨 위로 끌어올려지지만, 초기�
 ## 출처
 
 - Freecodecamp. 「var, let, const의 차이점」. [Freecodecamp](https://www.freecodecamp.org/korean/news/var-let-constyi-caijeomeun/)
+
+<div class="obsidian-links" style="display: none;">
+
+[\[JavaScript\] 자바스크립트 document.cookie와 XMLHttpRequest 사용법](2024-11-12-js-syntax.md)
+
+</div>

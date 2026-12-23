@@ -187,7 +187,7 @@ p⊃q
 
 <div class="obsidian-links" style="display: none;">
 
-[\[LOGIC\] 진리표 증명](2026-05-05-Proof-of-Validity-through-Truth-Tables.md)
-[\[LOGIC\] 자연 연역 2](2026-05-12-Natural-Deduction-2.md)
+[\[LOGIC\] 진리표 증명](2026-05-05-proof-of-validity-through-truth-tables.md)
+[\[LOGIC\] 자연 연역 2](2026-05-12-natural-deduction-2.md)
 
 </div>

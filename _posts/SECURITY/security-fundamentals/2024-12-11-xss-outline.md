@@ -222,11 +222,11 @@ burp, param check, response에 같은 값 있나?
 
 <div class="obsidian-links" style="display: none;">
 
-[\[CTF\] CTF 문제 풀이: XSS](../CTF/2024-12-18-CTF-XSS-1.md)
-[\[CTF\] CTF 문제 풀이: XSS - iframe tag 이용 다른 페이지 data 탈취하기](../CTF/2024-12-30-CTF-XSS-3.md)
-[\[SECURITY\] WEB 취약점](2025-02-21-WEB-Secure-Weak-Points.md)
+[\[CTF\] CTF 문제 풀이: XSS](../../../_unstaged/SECURITY/2024-12-18-ctf-xss-1.md)
+[\[CTF\] CTF 문제 풀이: XSS - iframe tag 이용 다른 페이지 data 탈취하기](../../../_unstaged/SECURITY/2024-12-30-ctf-xss-3.md)
+[\[SECURITY\] WEB 취약점](2025-02-21-web-secure-weak-points.md)
 [Web Security](../../../_unstaged/SECURITY/정보시/기말고사/8_Web_Security.md)
-[여기, 내 자리](../../../_unstaged/SECURITY/CTF/here-my-seat.md)
-[\[Dreamhack\] PTML](../../../_unstaged/SECURITY/CTF/2026-07-24-PTML.md)
+여기, 내 자리 (원본 확인 필요)
+\[Dreamhack\] PTML (원본 확인 필요)
 
 </div>

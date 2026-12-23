@@ -70,3 +70,9 @@ if __name__ == "__main__":
 ## 관련 문서
 
 - [FastAPI](FastAPI.md)
+
+<div class="obsidian-links" style="display: none;">
+
+[Celery](../web-server/Celery.md)
+
+</div>

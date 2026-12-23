@@ -133,7 +133,7 @@ $res = $conn -> query($query);
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] SQL Injection 정리](2024-11-14-SQL-Injection.md)
-[\[CTF\] CTF 문제 풀이: Blind SQL Injection](../CTF/2024-11-29-CTF-SQL-Injection-6.md)
+[\[SECURITY\] SQL Injection 정리](2024-11-14-sql-injection.md)
+[\[CTF\] CTF 문제 풀이: Blind SQL Injection](../../../_unstaged/SECURITY/2024-11-29-ctf-sql-injection-6.md)
 
 </div>

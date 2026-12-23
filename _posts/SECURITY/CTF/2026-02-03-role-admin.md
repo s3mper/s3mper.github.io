@@ -252,6 +252,6 @@ pw: `asdf`
 
 <div class="obsidian-links" style="display: none;">
 
-[\[SECURITY\] 인증/인가 취약점](../SECURITY_FUNDAMENTALS/2025-02-12-Authentication-and-Authorization.md)
+[\[SECURITY\] 인증/인가 취약점](../security-fundamentals/2025-02-12-authentication-and-authorization.md)
 
 </div>

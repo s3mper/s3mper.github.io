@@ -98,3 +98,9 @@ y &= \text{Softmax}(W_o h + b_o)
 |**시퀀스 정보 부족**|시간적 의존성(Long-term dependency) 학습 불가능|
 
 → **RNN 기반 NNLM**(Recurrent Neural Network Language Model, 2010 이후)이 등장했다.
+
+<div class="obsidian-links" style="display: none;">
+
+[Efficient_Estimation_of_Word Representation_in_Vector_Space](Efficient_Estimation_of_Word%20Representation_in_Vector_Space.md)
+
+</div>

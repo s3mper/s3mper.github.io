@@ -32,3 +32,9 @@ function login1($userid, $userpass) {
     else return 0;
 }
 ```
+
+<div class="obsidian-links" style="display: none;">
+
+[파일 인클루드 취약점의 원인과 동작 방식](../../../_posts/SECURITY/security-fundamentals/2025-02-06-file-include.md)
+
+</div>

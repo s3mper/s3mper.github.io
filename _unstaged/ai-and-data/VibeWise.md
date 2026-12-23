@@ -212,3 +212,9 @@ VibeWise는 “AI가 알아서 코드를 완성하는 도구”라기보다, 사
 - 사용자가 구현을 승인한다.
 - AI가 승인된 범위만 수정한다.
 - 변경 내용과 테스트 결과를 확인한다.
+
+<div class="obsidian-links" style="display: none;">
+
+[ECC 플러그인](ECC%20플러그인.md)
+
+</div>

@@ -112,3 +112,9 @@ Recall이 “양성을 얼마나 잘 맞추냐”면, TNR은 “음성을 얼마
 - Wikipedia. 「Wikipedia: Confusion matrix」. [Wikipedia](https://en.wikipedia.org/wiki/Confusion_matrix)
 - cosmiccoding.com.au. 「cosmiccoding: PR vs ROC Curves - Which to Use?」. [cosmiccoding.com.au](https://cosmiccoding.com.au/tutorials/pr_vs_roc_curves/)
 - Wikipedia. 「Wikipedia: Receiver operating characteristic」. [Wikipedia](https://en.wikipedia.org/wiki/Receiver_operating_characteristic)
+
+<div class="obsidian-links" style="display: none;">
+
+[FSD_프로젝트_회고_교차검증_보고서](../../sk-rookies/module-project-1/FSD_프로젝트_회고_교차검증_보고서.md)
+
+</div>

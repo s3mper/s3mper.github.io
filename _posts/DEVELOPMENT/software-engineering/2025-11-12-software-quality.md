@@ -88,3 +88,9 @@ tags: [software-design, software-quality]
 	- Extendability(확장성)
 - **Understandability(가독성)**
 	- Structure(구조)
+
+<div class="obsidian-links" style="display: none;">
+
+[Six Sigma와 소프트웨어 품질 모델 비교](2025-11-12-software-quality-model-4.md)
+
+</div>
