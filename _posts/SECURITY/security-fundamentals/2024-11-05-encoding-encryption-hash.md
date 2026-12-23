@@ -28,8 +28,6 @@ tags: [cryptography, security]
 
 ---
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-
 # 개요
 
 ```mermaid
@@ -123,11 +121,6 @@ Skipjack,
 - kdh10806. 「단/양방향 암호화 3」. [Velog](https://velog.io/@kdh10806/%EB%8B%A8%EB%B0%A9%ED%96%A5-%EC%95%94%ED%98%B8%ED%99%94-%EC%96%91%EB%B0%A9%ED%96%A5-%EC%95%94%ED%98%B8%ED%99%94)
 - 0boss. 「단/양방향 암호화 4」. [Tistory](https://0boss.tistory.com/71)
 - 양대일. 「정보보안 개론」.
-
-<script>
-mermaid.initialize({startOnLoad:true});
-window.mermaid.init(undefined, document.querySelectorAll('.language-mermaid'));
-</script>
 
 <div class="obsidian-links" style="display: none;">
 
